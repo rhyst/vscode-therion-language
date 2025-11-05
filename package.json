@@ -10,7 +10,7 @@
   },
   "version": "1.2.4",
   "engines": {
-    "vscode": "^1.42.0"
+    "vscode": "^1.60.0"
   },
   "categories": [
     "Programming Languages"
@@ -245,7 +245,7 @@
     "webpack-cli": "^4.9.1"
   },
   "scripts": {
-    "yaml-to-json": "bash -c 'for file in syntaxes/*.yaml; do ./node_modules/.bin/js-yaml $file > ${file/yaml/json}; done'",
+    "yaml-to-json": "node convert-yaml.js",
     "vscode:prepublish": "npm run build",
     "publish": "vsce publish",
     "build": "webpack --mode production && npm run yaml-to-json",
