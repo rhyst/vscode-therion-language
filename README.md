@@ -106,6 +106,15 @@ On Linux you can likely leave this as `therion` as it normally is available on y
 
 When running in this extension remotely in WSL it is assumed that therion will be installed in WSL and any GUI programs (Inkscape / PDF readers) will be installed in Windows. It is possible to override this behaviour for inkscape using the `Use WSL inkscape` option.
 
+## Noticed
+
+Before build run:
+
+```
+npm update webpack webpack-cli webpack-dev-server
+npm update terser-webpack-plugin webpack
+```
+
 # Attribution
 
 - The metapost language definition found in this extension is based on work done here: https://github.com/fjebaker/vscode-metapost
